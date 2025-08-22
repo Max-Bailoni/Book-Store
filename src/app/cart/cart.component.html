@@ -1,0 +1,29 @@
+<div class="container pt-5">
+    <table class="table table-dark table-striped">
+        <thead>
+            <tr>
+                
+                <th scope="col">Author and title</th>
+                <th scope="col">Price</th>
+            </tr>
+        </thead>
+
+        @for (book of cart; track book.id) {
+           <tbody>
+                <tr>
+                    
+                    <td>{{ book.title }} by {{ book.author }}</td>
+                    <td>{{ book.price }}</td>
+                    
+                </tr>
+            </tbody>
+        
+        }
+
+    </table>
+
+    <h2 class="text-center p-3">Total: {{ roundTotal }}€</h2>
+    <h3 class="text-center p-3">Shipping: {{ roundShipping}}€</h3>
+    <h2 class="text-center p-3 mb-5">A -15% discount will be included in the price, if your bill is more than 40€!</h2>
+    
+</div>

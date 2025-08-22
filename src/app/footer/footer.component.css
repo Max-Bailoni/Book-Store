@@ -1,0 +1,43 @@
+* {
+    padding:0;
+    margin:0;
+    box-sizing: content-box;
+}
+
+.footer {
+    position:sticky;
+    bottom:0; 
+    width:100%;
+    color:whitesmoke;
+    background-color: black;
+}
+
+.footer-wrap>.links {
+    display:flex;
+    justify-content: center;
+    gap:1rem;
+    margin-top:4px;
+}
+
+.footer-wrap>.links>a{
+    color:black;
+    margin:2px;
+    color:whitesmoke;
+}
+
+.socials {
+    display:flex;
+    justify-content: center;
+    gap:0.5rem;
+}
+
+.socials>img {
+    height:20px;
+    width:20px;
+    background-color: whitesmoke;
+}
+
+p {
+    text-align: center;
+    padding:.2em;
+}

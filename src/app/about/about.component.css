@@ -1,0 +1,29 @@
+* {
+    box-sizing:content-box;
+    margin:0;
+    padding:0;
+}
+
+.pic {
+    height:500px;
+    width:500px;
+    display:flex;
+    justify-self: center;
+}
+
+.flex {
+    display:flex;
+    gap:1rem;
+    margin-bottom:15px
+}
+
+.text {
+    margin-top:auto;
+    margin-bottom:auto;
+    text-align: center;
+}
+
+img {
+    border-radius: 4px;
+    box-shadow: inset 1px 1px black;
+}

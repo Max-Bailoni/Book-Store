@@ -1,0 +1,17 @@
+<div class="container p-5 mx-auto">
+    <div class="card " style="width: 18rem">
+        @if (book) {
+        <img src="images/{{ book.image }}" class="card-img-top" alt="book">
+        <div class="card-body">
+            <h5 class="card-title p-1">{{ book.title }} - {{ book.subtitle }}</h5>
+            <p class="card-text p-1">by {{ book.author }}</p>
+            <p class="card-text p-1">published: {{ book.published }} by {{ book.publishingHouse }}</p>
+            <p class="card-text p-1">pages: {{ book.pages }}; price: {{ book.price }}</p>
+            <p class="card-text p-1">description: {{ book.description }}</p>
+            <div class="wrapper">
+                <a class="btn btn-dark p-2 m-1" (click)="toCart(book)">Add to cart</a>
+            </div>
+        </div>
+    }
+    </div>
+</div>

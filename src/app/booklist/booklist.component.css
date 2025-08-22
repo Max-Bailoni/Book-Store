@@ -1,0 +1,22 @@
+* {
+    box-sizing:content-box;
+    margin:0;
+    padding:0;
+}
+
+.flex {
+    display:flex;
+    justify-content: space-between;
+}
+
+.nA {
+    font-weight: bold;
+    text-align: center;
+    margin-top:15px;
+}
+
+.wrapper {
+    width:100vw;
+    display:flex;
+    justify-content: center;
+}
